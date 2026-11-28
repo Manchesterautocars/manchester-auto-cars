@@ -37,7 +37,13 @@ export default function TrustSection() {
                 </div>
               </Reveal>
             );
-          })}
+                    })}
+          <p className="col-span-full mt-1 font-body text-xs leading-relaxed text-mist sm:text-sm">
+            <strong>Warranty Disclaimer:</strong> Selected cars only are
+            covered by a 1,000-mile or 3-month warranty, whichever comes
+            first; EV batteries and hybrid battery systems are excluded.
+            Terms and conditions apply.
+          </p>
         </div>
       </div>
     </section>
