@@ -18,6 +18,12 @@ export default function TermsPage() {
           supplied finalised terms and conditions — please replace this text
           with reviewed terms before launch.
         </p>
+         <p>
+          <strong>Warranty Disclaimer:</strong> Selected cars only are
+          covered by a 1,000-mile or 3-month warranty, whichever comes
+          first; EV batteries and hybrid battery systems are excluded.
+          Terms and conditions apply.
+        </p>
         <p>
           For any questions in the meantime, contact us at{" "}
           <a href={`mailto:${settings.email}`}>{settings.email}</a>.
